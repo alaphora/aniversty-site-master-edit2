@@ -49,10 +49,9 @@ export default function Home() {
     setShowTapToReveal(false)
     setShowContent(true)
 
-
-     setTimeout(() => {
-       setPlaySong(true)
-     }, 1000);
+    setTimeout(() => {
+      setPlaySong(true)
+    }, 1000)
   }
 
   // Add your photos here
@@ -65,12 +64,13 @@ export default function Home() {
 
   // Change this message according to you
   const message = `Dear logy,
-This journey with you has been the most beautiful adventure of my life. Every month,week,day,hour,moment,second spent with you feels like a blessing, and I cherish each day we've been together.
+This journey with you has been the most beautiful adventure of my life. Every month, week, day, hour, moment, second spent with you feels like a blessing, and I cherish each day we've been together.
 From our first meeting to today, you've filled my life with joy, laughter, and unconditional love. Your smile brightens my darkest days, and your love gives me strength when I need it most.
-As we celebrate your firist birthday together, I want you to know that my love for you grows stronger with each passing day. You are my best friend, my confidant, and my soulmate.
+As we celebrate your first birthday together, I want you to know that my love for you grows stronger with each passing day. You are my best friend, my confidant, and my soulmate.
 Happy birthday gogty, my love! Here's to many more years of creating beautiful memories together.
 With all my heart,
 3moory
+`
 
   return (
     <main className="min-h-screen overflow-x-hidden bg-gradient-to-br from-pink-100 via-purple-50 to-blue-100">
@@ -123,7 +123,8 @@ With all my heart,
             <Countdown targetDate={ANNIVERSARY_DATE} onComplete={handleCountdownComplete} />
           </motion.div>
         ) : showTapToReveal ? (
-          <TapToReveal key="tap-to-reveal" onReveal={handleReveal} />) : (
+          <TapToReveal key="tap-to-reveal" onReveal={handleReveal} />
+        ) : (
           <>
             {/* Uncomment this if you want to add a background song */}
             {/* <MusicPlayer playSong={playSong} />  */}
@@ -175,3 +176,4 @@ With all my heart,
     </main>
   )
 }
+
